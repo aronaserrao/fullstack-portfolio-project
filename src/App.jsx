@@ -1,6 +1,5 @@
 import { useState } from "react";
 
-// Module 2: reusable component using props.
 function Section({ title, children }) {
   return (
     <section>
@@ -10,7 +9,6 @@ function Section({ title, children }) {
   );
 }
 
-// Module 2: receives project details through props.
 function ProjectCard({ project }) {
   return (
     <div className="project">
@@ -21,7 +19,6 @@ function ProjectCard({ project }) {
 }
 
 function App() {
-  // Module 3: state stores projects and input values.
   const [projects, setProjects] = useState([
     {
       title: "Personal Portfolio Website",
@@ -32,17 +29,15 @@ function App() {
   const [description, setDescription] = useState("");
   const [message, setMessage] = useState("");
 
-  // Module 1 and 3: function, event handling and state update.
   function addProject(event) {
     event.preventDefault();
 
-    // Module 1: if statement and string checking.
     if (title.trim() === "" || description.trim() === "") {
       setMessage("Please enter both a title and description.");
       return;
     }
 
-    // Module 1: object and array; Module 3: update state.
+    
     const newProject = {
       title: title,
       description: description
